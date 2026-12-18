@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080611" />
+  <meta name="description" content="Chamindu Nimsara — Software Engineer. Explore my skills, education and work." />
+  <title>Chamindu Nimsara | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Chamindu Nimsara home"><span>C</span><i> N</i></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Chamindu<br><span class="gradient-text">Nimsara.</span></h1>
+        <div class="role-line"><span class="role-bar"></span> SOFTWARE ENGINEER</div>
+        <p class="hero-description">I’m an ICT undergraduate passionate about turning ideas into thoughtful digital experiences through code, creativity and continuous learning.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" 
+            href="assets/Chamindu_Nimsara_CV.pdf"
+            download="Chamindu_Nimsara_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer">Download CV
+          </a>
+        </div>
+        <div class="hero-social"><span>FOLLOW MY JOURNEY</span><i></i><a href="#contact">EMAIL ↗</a></div>
+      </div>
+
+      <div class="hero-art reveal" data-tilt>
+        <div class="art-grid"></div><div class="portrait-halo"></div>
+        <div class="portrait-card">
+          <div class="portrait-topline"><span>CN / PROFILE</span><span>01 — 04</span></div>
+          <div class="hero-photo-frame"><img class="profile-image" src="assets/profile.jpg" loading="eager" alt="Portrait of Chamindu Nimsara" /></div>
+          <div class="portrait-bottomline"><span>CHAMINDU NIMSARA</span><span>SOFTWARE ENGINEER</span></div>
+        </div>
+        <div class="orbit orbit-a"></div>
+        <div class="float-chip chip-top"><span class="chip-icon">✳</span><span><b>Curious mind</b><small>Always learning</small></span></div>
+        <div class="float-chip chip-bottom"><span class="chip-icon code-icon">&lt;/&gt;</span><span><b>Building with code</b><small>One idea at a time</small></span></div>
+        <div class="art-caption">DIGITAL CRAFT / 001</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro-strip">
+      <div class="strip-track"><span>DESIGN MINDS</span><b>✳</b><span>ENGINEER IDEAS</span><b>✳</b><span>BUILD THE FUTURE</span><b>✳</b><span>DESIGN MINDS</span><b>✳</b><span>ENGINEER IDEAS</span><b>✳</b></div>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-label reveal"><span>01 / ABOUT ME</span><i></i><span>THE PERSON BEHIND THE CODE</span></div>
+      <div class="about-grid">
+        <div class="about-heading reveal"><h2>Curiosity<br>turned into<br><span class="gradient-text">creation.</span></h2></div>
+        <div class="about-content reveal">
+          <p class="lead">I’m <strong>Chamindu Nimsara</strong>, an Information and Communication Technology undergraduate with an interest in software engineering and modern technology.</p>
+          <p>I enjoy exploring how things work, strengthening my programming foundations and creating practical solutions. I believe every project is an opportunity to learn, improve and make something meaningful.</p>
+          <div class="education-card glass-card">
+            <div class="edu-icon">✧</div><div><span class="mini-label">EDUCATION</span><h3>Bachelor of Information and Communication Technology (Honours)</h3><p>Undergraduate studies · Information & Communication Technology</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-label reveal"><span>02 / TOOLKIT</span><i></i><span>TECHNICAL SKILLS</span></div>
+      <div class="section-heading reveal"><h2>Tools I use to<br><span class="gradient-text">bring ideas to life.</span></h2><p>A growing toolkit built through study, practice and curiosity.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-symbol html-symbol">5</span><span class="skill-index">01</span></div><h3>HTML</h3><p>Structuring clear, accessible web content.</p><div class="skill-line"><span style="--level:82%"></span></div><small>WEB STRUCTURE</small></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-symbol css-symbol">✳</span><span class="skill-index">02</span></div><h3>CSS</h3><p>Crafting responsive layouts and visual styles.</p><div class="skill-line"><span style="--level:76%"></span></div><small>VISUAL DESIGN</small></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-symbol java-symbol">♨</span><span class="skill-index">03</span></div><h3>Java</h3><p>Developing programming and OOP foundations.</p><div class="skill-line"><span style="--level:70%"></span></div><small>PROGRAMMING</small></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-symbol python-symbol">Py</span><span class="skill-index">04</span></div><h3>Python</h3><p>Learning to solve problems with clean code.</p><div class="skill-line"><span style="--level:72%"></span></div><small>DEVELOPMENT</small></article>
+        <article class="skill-card glass-card reveal"><div class="skill-top"><span class="skill-symbol db-symbol">◈</span><span class="skill-index">05</span></div><h3>Database</h3><p>Working with data organization and storage.</p><div class="skill-line"><span style="--level:68%"></span></div><small>DATA MANAGEMENT</small></article>
+      </div>
+      <p class="skill-note">Skill indicators are visual placeholders. Adjust them to reflect your real proficiency.</p>
+    </section>
+
+    
+    <section class="section-wrap projects-section" id="projects">
+
+      <div class="section-label reveal">
+        <span>03 / SELECTED WORK</span>
+        <i></i>
+        <span>PROJECTS & EXPERIMENTS</span>
+      </div>
+
+      <div class="project-intro reveal">
+        <h2>Ideas become<br>
+          <span class="gradient-text">real things.</span>
+        </h2>
+      </div>
+
+      <div class="projects-grid">
+
+        
+        <!-- PROJECT 01 -->
+        <div class="project-placeholder glass-card reveal">
+
+            <!-- Project Preview Image -->
+            <div class="project-art">
+                <img
+                    src="assets/smart-classroom.jpg"
+                    alt="Smart Classroom System project preview"
+                    class="project-image" loading="lazy"
+                >
+            </div>
+
+            <!-- Project Details -->
+            <div class="project-info">
+
+                <span class="mini-label">PROJECT / 001</span>
+
+                <h3>Smart Class Room System</h3>
+
+                <p>
+                    Developed using Arduino and a C# desktop interface,
+                    this IoT-based system integrates hardware sensors
+                    with real-time software control for smart classroom management.
+                </p>
+
+                <!-- Technologies -->
+                <span class="tag-list">
+                    <i>C#</i>
+                    <i>Arduino</i>
+                    <i>IoT</i>
+                </span>
+
+                <!-- Project Links -->
+                <div class="project-buttons">
+
+                    <a href="assets/certificate.jpg"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="button button-primary">
+                        Certificate View ↗
+                    </a>
+
+                    <a href="https://github.com/chamindunimsara/Smart-Classroom-System-IoT"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="button button-ghost">
+                        Source Code ↗
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PROJECT 02 -->
+        <div class="project-placeholder glass-card reveal">
+          <div class="project-art">
+            <img
+                    src="assets/student-managment.jpg"
+                    alt="Student Management System project preview"
+                    class="project-image" loading="lazy"
+                >
+          </div>
+
+          <div class="project-info">
+            <span class="mini-label">PROJECT / 002</span>
+            <h3>Student Management System</h3>
+            <p>A system designed to manage student information, academic records and other student-related data.</p>
+
+            <span class="tag-list">
+              <i>C#</i>
+            </span>
+
+            <div class="project-buttons">
+
+              <a href="https://github.com/chamindunimsara/Student-Hostel-Management-System"
+                target="_blank" rel="noopener noreferrer"
+                class="button button-ghost">Source Code ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 03 -->
+        <div class="project-placeholder glass-card reveal">
+          <div class="project-art">
+            <img
+                    src="assets/project3.jpg"
+                    alt="Student Performance Prediction project preview"
+                    class="project-image" loading="lazy"
+                >
+          </div>
+
+          <div class="project-info">
+            <span class="mini-label">PROJECT / 003</span>
+            <h3>Student Performance Prediction</h3>
+            <p>EduMetric is a responsive learning-analytics dashboard designed to visualize student outcomes and demonstrate early-support estimation using sample data.</p>
+
+            <span class="tag-list">
+              <i>PYTHON</i><i>PROGRAMMING</i>
+            </span>
+
+            <div class="project-buttons">
+              <a href="https://chamindunimsara.github.io/Student-Performance-Prediction/"
+                target="_blank" rel="noopener noreferrer"
+                class="button button-primary">Live Demo ↗</a>
+
+              <a href="https://github.com/chamindunimsara/Student-Performance-Prediction"
+                target="_blank" rel="noopener noreferrer"
+                class="button button-ghost">Source Code ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="contact-section" id="contact">
+      <div class="contact-orb"></div>
+      <div class="section-wrap contact-inner reveal">
+        <div class="section-label"><span>04 / CONTACT</span><i></i><span>LET'S CONNECT</span></div>
+        <p class="mini-label">HAVE AN IDEA OR AN OPPORTUNITY?</p>
+        <h2>Let's make<br><span class="gradient-text">something matter.</span></h2>
+        <p class="contact-copy">I'm always interested in learning, collaborating and connecting with people who love building meaningful things.</p>
+        <div class="contact-panel">
+          <div class="contact-panel-heading"><div><span class="mini-label">CONTACT DETAILS</span><h3>Let’s start a conversation.</h3></div><span class="contact-panel-mark">C<span> N</span></span></div>
+          <div class="contact-layout">
+            <div class="contact-details">
+              <a class="contact-method" href="mailto:chamidunimsara872@gmail.com"><span class="method-icon">✉</span><span><small>EMAIL</small><b>chamidunimsara872@gmail.com</b></span><i>↗</i></a>
+              <a class="contact-method" href="tel:+94750528147"><span class="method-icon">☎</span><span><small>PHONE</small><b>+94 750 528147</b></span><i>↗</i></a>
+              <a class="contact-method" href="https://github.com/chamindunimsara" target="_blank" rel="noopener noreferrer"><span class="method-icon social-glyph">GH</span><span><small>GITHUB</small><b>github.com/chamindunimsara</b></span><i>↗</i></a>
+              <a class="contact-method" href="https://www.linkedin.com/in/chamidu-nimsara-b58123457" target="_blank" rel="noopener noreferrer"><span class="method-icon social-glyph">in</span><span><small>LINKEDIN</small><b>linkedin.com/in/chamidu-nimsara</b></span><i>↗</i></a>
+            </div>
+            <form class="message-form" id="message-form">
+              <div class="form-heading"><span class="mini-label">SEND ME A MESSAGE</span><span class="form-spark">✳</span></div>
+              <label for="sender-name">YOUR NAME</label><input id="sender-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required />
+              <label for="sender-email">YOUR EMAIL</label><input id="sender-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <label for="sender-message">MESSAGE</label><textarea id="sender-message" name="message" rows="4" placeholder="Tell me what’s on your mind..." required></textarea>
+              <button class="button button-primary form-submit" type="submit">Prepare message <span>↗</span></button>
+              <p class="form-note">Your email app opens with the message ready to send.</p>
+            </form>
+          </div>
+        </div>
+        <div class="contact-bottom"><span>CHAMINDU NIMSARA / SOFTWARE ENGINEER</span><a href="#home">BACK TO TOP ↑</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> CHAMINDU NIMSARA</span><span>DESIGNED WITH CURIOSITY <b>✳</b></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
